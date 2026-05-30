@@ -140,7 +140,7 @@ This test executes the complete 3-node flow across fsn, nbg and hel.
 The test is executed from the main server.
 
 ```bash
-ssh root@5.9.95.222
+ssh <user>@<main-server>
 cd /opt/pharmacy/repo
 ls
 ```
