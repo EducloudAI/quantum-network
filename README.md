@@ -2,9 +2,9 @@
 
 > Cryptographically fragmented distributed storage of data records across geographically and jurisdictionally separated network nodes.
 
-A two-layer fragmentation protocol that splits both an encryption key and the encrypted payload into independent shares, then distributes the resulting share pairs over three storage nodes in separate jurisdictions. Reconstruction requires the prescribed combination of all ciphertext shares and the required key shares; compromise of a single node — or any insufficient subset — leaves information-theoretically insufficient data to recover the original record.
+A two-layer fragmentation protocol that splits both an encryption key and the encrypted payload into independent shares, then distributes the resulting share pairs over three storage nodes in separate jurisdictions. Reconstruction requires the prescribed combination of all ciphertext shares and the required key shares; compromise of a single node - or any insufficient subset - leaves information-theoretically insufficient data to recover the original record.
 
-**Status:** Patent filing v1.0 — Charles Doest. Phase-1 internal testbed validation passed (2026-05-17).
+**Status:** Patent filing v1.0 - Charles Doest. Phase-1 internal testbed validation passed (2026-05-17).
 
 ---
 
@@ -12,7 +12,7 @@ A two-layer fragmentation protocol that splits both an encryption key and the en
 
 | Path | Description |
 | --- | --- |
-| [`docs/patent.md`](docs/patent.md) | Full patent specification (§1–§16: technical field, claims, drawings). |
+| [`docs/patent.md`](docs/patent.md) | Full patent specification (§1-§16: technical field, claims, drawings). |
 | [`docs/testbed-specs.md`](docs/testbed-specs.md) | Node configuration of the 3-node phase-1 testbed (fsn / nbg / hel). |
 | [`docs/test-execution.md`](docs/test-execution.md) | Step-by-step test procedure, commands, expected outcomes. |
 | [`docs/validation-evidence.md`](docs/validation-evidence.md) | Targeted phase-1 validation evidence with acceptance criteria. |
@@ -24,14 +24,14 @@ A two-layer fragmentation protocol that splits both an encryption key and the en
 
 ## How it works
 
-1. **Canonicalize** — the data record is serialized to a fixed binary payload.
-2. **Encrypt** — payload is encrypted with `ChaCha20-Poly1305` (AEAD) under a per-record key K and nonce.
-3. **Split the key** — K is split into n shares via a k-out-of-n threshold scheme.
-4. **Split the ciphertext** — independently split via n-out-of-n XOR sharing.
-5. **Compose share pairs** — each storage node receives exactly one key share and one ciphertext share.
-6. **Distribute** — share pairs are transported over separate secure connections to geographically and jurisdictionally separated nodes.
-7. **Reconstruct** — only possible with all required ciphertext shares **and** at least k key shares; verified by AEAD integrity check.
-8. **Audit** — every split/recombine emits an append-only, hash-only audit event with no plaintext.
+1. **Canonicalize** - the data record is serialized to a fixed binary payload.
+2. **Encrypt** - payload is encrypted with `ChaCha20-Poly1305` (AEAD) under a per-record key K and nonce.
+3. **Split the key** - K is split into n shares via a k-out-of-n threshold scheme.
+4. **Split the ciphertext** - independently split via n-out-of-n XOR sharing.
+5. **Compose share pairs** - each storage node receives exactly one key share and one ciphertext share.
+6. **Distribute** - share pairs are transported over separate secure connections to geographically and jurisdictionally separated nodes.
+7. **Reconstruct** - only possible with all required ciphertext shares **and** at least k key shares; verified by AEAD integrity check.
+8. **Audit** - every split/recombine emits an append-only, hash-only audit event with no plaintext.
 
 See [`docs/patent.md`](docs/patent.md) for the full technical description, definitions and claims.
 
@@ -69,4 +69,4 @@ Phase-1 run on 2026-05-17 reported both `fragment-roundtrip` and `3node-smoke` a
 
 ## License
 
-See [LICENSE](LICENSE). Patent pending — all rights reserved on the specification text and claims.
+See [LICENSE](LICENSE). Patent pending - all rights reserved on the specification text and claims.

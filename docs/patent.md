@@ -606,22 +606,22 @@ Figure 9 shows a simplified example of a 3-out-of-3 XOR fragmentation. To split 
 
 ![Figure 5 - Hash-only audit trail](../figures/Figure%205%20-%20Hash-only%20audit%20trail.png)
 
-**Figure 6 – Implementation components 3-node testbed**
+**Figure 6 - Implementation components 3-node testbed**
 
 ![Figure 6 - Implementation components 3-node testbed](../figures/Figure%206%20-%20Implementation%20components%203-node%20testbed.png)
 
-**Figure 7 – Fragmentation and storage flow**
+**Figure 7 - Fragmentation and storage flow**
 
 ![Figure 7 - Fragmentation and storage flow](../figures/Figure%207%20-%20Fragmentation%20and%20storage%20flow.png)
 
-**Figure 8 – Retrieval and recombination flow**
+**Figure 8 - Retrieval and recombination flow**
 
 ![Figure 8 - Retrieval and recombination flow](../figures/Figure%208%20-%20Retrieval%20and%20recombination%20flow.png)
 
-**Figure 9 – Example of 3-out-of-3 XOR fragmentation**
+**Figure 9 - Example of 3-out-of-3 XOR fragmentation**
 
 ![Figure 9 - Example of 3-out-of-3 XOR fragmentation](../figures/Figure%209%20-%20example-of-3-out-of-3-XOR-fragmentation.png)
 
-**Figure 10 – VPN tunnels**
+**Figure 10 - VPN tunnels**
 
 ![Figure 10 - VPN tunnels](../figures/Figure%2010%20-%20VPN%20tunnels.png)
