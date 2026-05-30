@@ -1,13 +1,13 @@
 """
-Transport: distribute & collect shares from fragnode-servers over WireGuard mesh.
+Transport: distribute & collect shares from fragnode servers over the WireGuard mesh.
 
-Encoding: elke share wordt verzonden als binary blob, format
-    KEY_PART (32 bytes) || CIPHERTEXT_PART (variabele lengte)
+Encoding: each share is sent as a binary blob, format
+    KEY_PART (32 bytes) || CIPHERTEXT_PART (variable length)
 
-Bij retrieval idem; we splitsen op exact byte 32 om beide delen terug te krijgen.
+Retrieval is symmetric; we split at exactly byte 32 to recover both parts.
 
-Authenticatie: Bearer-token per node (ADR-007 fase 1).
-Toekomst (fase 2+): mTLS met PQC-TLS Kyber768 — vervangt Bearer-headers.
+Authentication: Bearer token per node (ADR-007 phase 1).
+Future (phase 2+): mTLS with PQC-TLS Kyber768 - replaces Bearer headers.
 """
 from __future__ import annotations
 

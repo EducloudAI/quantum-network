@@ -172,7 +172,7 @@ The AEAD encryption produces a ciphertext, including integrity protection, for e
 
 ### 7.3 Key fragmentation
 
-The key K is split into n key shares. In a preferred embodiment a k-out-of-n threshold secret sharing scheme is used, for example Shamir’s Secret Sharing. At least k key shares are then required to reconstruct K.
+The key K is split into n key shares. In a preferred embodiment a k-out-of-n threshold secret sharing scheme is used, for example Shamir's Secret Sharing. At least k key shares are then required to reconstruct K.
 
 In a concrete 3-node embodiment, the key can also be split with a 3-out-of-3 XOR scheme. Two random key parts are generated and the third key part is computed by XOR of the key with the two random key parts. In that embodiment, all three key shares are required for reconstruction.
 
@@ -332,7 +332,7 @@ The invention is not limited to three nodes. The number of nodes may be greater 
 
 The AEAD encryption may be performed with ChaCha20-Poly1305, AES-GCM or another suitable scheme for authenticated encryption.
 
-The key fragmentation may be performed with Shamir’s Secret Sharing, XOR-based sharing for n-out-of-n, or another cryptographic secret sharing scheme.
+The key fragmentation may be performed with Shamir's Secret Sharing, XOR-based sharing for n-out-of-n, or another cryptographic secret sharing scheme.
 
 In a strict security profile, the ciphertext fragmentation may be n-out-of-n, so that all ciphertext shares are required. In an availability profile, another form of erasure coding or threshold-based payload fragmentation may be used, provided that the individual shares do not contain usable semantic information.
 
@@ -541,7 +541,7 @@ Figure 1 shows an application or AI-Native runtime that distributes data records
 
 **Figure 2 - Split flow**
 
-Figure 2 shows the split flow.A data record is canonically serialized into a binary payload, after which the payload is encrypted with AEAD. The key is split into key shares and the ciphertext is split independently thereof into ciphertext shares. Then, per storage node, one share pair is formed, consisting of one key share and one ciphertext share.
+Figure 2 shows the split flow. A data record is canonically serialized into a binary payload, after which the payload is encrypted with AEAD. The key is split into key shares and the ciphertext is split independently thereof into ciphertext shares. Then, per storage node, one share pair is formed, consisting of one key share and one ciphertext share.
 
 **Figure 3 - Recombine flow**
 
@@ -553,7 +553,7 @@ Figure 4 shows the main attack scenarios. The figure illustrates that compromise
 
 **Figure 5 - Hash-only audit trail**
 
-Figure 5 shows the hash-only audit trail.Fragmentation and recombination operations supply hashes and non-sensitive metadata to an append-only audit trail. The audit trail contains no plaintext of the data record, no bearer tokens, no secret keys and no other sensitive or confidential content. The audit trail supports compliance, replay and evidence generation.
+Figure 5 shows the hash-only audit trail. Fragmentation and recombination operations supply hashes and non-sensitive metadata to an append-only audit trail. The audit trail contains no plaintext of the data record, no bearer tokens, no secret keys and no other sensitive or confidential content. The audit trail supports compliance, replay and evidence generation.
 
 **Figure 6 - Implementation components 3-node testbed**
 

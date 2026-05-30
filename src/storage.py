@@ -25,7 +25,7 @@ CREATE TABLE IF NOT EXISTS access_log (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     fragment_id TEXT NOT NULL,
     operation TEXT NOT NULL,         -- store | retrieve | delete
-    actor TEXT,                      -- bearer-token-hash of mTLS-CN later
+    actor TEXT,                      -- bearer-token hash or mTLS CN later
     ts TEXT NOT NULL,
     success INTEGER NOT NULL
 );
@@ -37,7 +37,7 @@ CREATE INDEX IF NOT EXISTS idx_access_ts ON access_log(ts DESC);
 class ShareStorage:
     """Thread-safe-ish SQLite store for fragment shares.
 
-    For our PoC throughput (a few req/s) SQLite met WAL mode is meer dan voldoende.
+    For our PoC throughput (a few req/s) SQLite with WAL mode is more than sufficient.
     """
 
     def __init__(self, db_path: str | Path) -> None:

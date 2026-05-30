@@ -2,17 +2,18 @@
 fragnode FastAPI service.
 
 Endpoints:
-    GET  /health                   — liveness check
-    GET  /stats                    — share-count en byte-totaal
-    POST /shares/{fragment_id}     — opslaan (binary body)
-    GET  /shares/{fragment_id}     — ophalen
-    DELETE /shares/{fragment_id}   — verwijderen
-    GET  /metrics                  — Prometheus exposition (later, ADR-005)
+    GET  /health                   - liveness check
+    GET  /stats                    - share count and byte total
+    POST /shares/{fragment_id}     - store (binary body)
+    GET  /shares/{fragment_id}     - retrieve
+    DELETE /shares/{fragment_id}   - delete
+    GET  /metrics                  - Prometheus exposition (later, ADR-005)
 
-Authenticatie: Bearer-token in `Authorization: Bearer <token>`. Token komt
-uit FRAGNODE_TOKEN env-var. Master kent het token; fragnode controleert.
+Authentication: Bearer token in `Authorization: Bearer <token>`. The token
+is read from the FRAGNODE_TOKEN environment variable. The master knows the
+token; the fragnode verifies it.
 
-Listen-bind: standaard 10.100.0.0:8000 (WireGuard-interface). Niet publiek.
+Listen-bind: defaults to 10.100.0.0:8000 (WireGuard interface). Not public.
 """
 from __future__ import annotations
 
