@@ -1,0 +1,140 @@
+{
+  "test_id": "3node-smoke",
+  "name": "3-node mesh end-to-end smoke",
+  "status": "passed",
+  "duration_ms": 137.413,
+  "plaintext_sha256": "2f436c33f92dd40fab861b568a945a15fb29fec5aaf64d822eb2ed9a75c10b51",
+  "recombined_sha256": "2f436c33f92dd40fab861b568a945a15fb29fec5aaf64d822eb2ed9a75c10b51",
+  "metadata": {
+    "fragment_id": "201f15e0-3d28-4958-adf2-dd3332fc67e8",
+    "nonce_b64": "ZrREDcsBt5WGG+p5",
+    "aad_b64": "Y2xhaW0zLXBoYXNlMS0zbm9kZS1zbW9rZQ==",
+    "plaintext_size": 340,
+    "ciphertext_size": 356,
+    "node_names": [
+      "fsn",
+      "nbg",
+      "hel"
+    ]
+  },
+  "nodes": [
+    {
+      "name": "fsn",
+      "base_url": "http://10.100.0.1:8000",
+      "role": "local fragnode on main server"
+    },
+    {
+      "name": "nbg",
+      "base_url": "http://10.100.0.2:8000",
+      "role": "pharmacy fragnode"
+    },
+    {
+      "name": "hel",
+      "base_url": "http://10.100.0.3:8000",
+      "role": "pharmacy fragnode"
+    }
+  ],
+  "store_results": [
+    {
+      "node_name": "fsn",
+      "base_url": "http://10.100.0.1:8000",
+      "http_status": 201,
+      "duration_ms": 3.378,
+      "request_share_sha256": "7b5f85fe93f5f802938bbd371a67ab59209756e17ffb293c85b588e139d46b3c",
+      "response": {
+        "fragment_id": "201f15e0-3d28-4958-adf2-dd3332fc67e8",
+        "integrity_hash": "7b5f85fe93f5f802938bbd371a67ab59209756e17ffb293c85b588e139d46b3c",
+        "size_bytes": 388,
+        "stored_at": "2026-05-17T21:24:11.522568+00:00"
+      }
+    },
+    {
+      "node_name": "nbg",
+      "base_url": "http://10.100.0.2:8000",
+      "http_status": 201,
+      "duration_ms": 12.204,
+      "request_share_sha256": "55a056f4af4473373aa2479e61f3997f7ca20f283fe814810d144038c4379fa0",
+      "response": {
+        "fragment_id": "201f15e0-3d28-4958-adf2-dd3332fc67e8",
+        "integrity_hash": "55a056f4af4473373aa2479e61f3997f7ca20f283fe814810d144038c4379fa0",
+        "size_bytes": 388,
+        "stored_at": "2026-05-17T21:24:11.531424+00:00"
+      }
+    },
+    {
+      "node_name": "hel",
+      "base_url": "http://10.100.0.3:8000",
+      "http_status": 201,
+      "duration_ms": 64.314,
+      "request_share_sha256": "f0224b21c2d675f70ebb0250cdf478eae3607dbe4061944e49bebf8b7d9bf6f7",
+      "response": {
+        "fragment_id": "201f15e0-3d28-4958-adf2-dd3332fc67e8",
+        "integrity_hash": "f0224b21c2d675f70ebb0250cdf478eae3607dbe4061944e49bebf8b7d9bf6f7",
+        "size_bytes": 388,
+        "stored_at": "2026-05-17T21:24:11.579313+00:00"
+      }
+    }
+  ],
+  "retrieve_results": [
+    {
+      "node_name": "fsn",
+      "base_url": "http://10.100.0.1:8000",
+      "http_status": 200,
+      "duration_ms": 8.207,
+      "retrieved_share_sha256": "7b5f85fe93f5f802938bbd371a67ab59209756e17ffb293c85b588e139d46b3c",
+      "x_integrity_hash": "7b5f85fe93f5f802938bbd371a67ab59209756e17ffb293c85b588e139d46b3c",
+      "x_size_bytes": "388",
+      "share_index": 0,
+      "decoded_key_part_size": 32,
+      "decoded_ciphertext_part_size": 356
+    },
+    {
+      "node_name": "nbg",
+      "base_url": "http://10.100.0.2:8000",
+      "http_status": 200,
+      "duration_ms": 10.432,
+      "retrieved_share_sha256": "55a056f4af4473373aa2479e61f3997f7ca20f283fe814810d144038c4379fa0",
+      "x_integrity_hash": "55a056f4af4473373aa2479e61f3997f7ca20f283fe814810d144038c4379fa0",
+      "x_size_bytes": "388",
+      "share_index": 1,
+      "decoded_key_part_size": 32,
+      "decoded_ciphertext_part_size": 356
+    },
+    {
+      "node_name": "hel",
+      "base_url": "http://10.100.0.3:8000",
+      "http_status": 200,
+      "duration_ms": 37.975,
+      "retrieved_share_sha256": "f0224b21c2d675f70ebb0250cdf478eae3607dbe4061944e49bebf8b7d9bf6f7",
+      "x_integrity_hash": "f0224b21c2d675f70ebb0250cdf478eae3607dbe4061944e49bebf8b7d9bf6f7",
+      "x_size_bytes": "388",
+      "share_index": 2,
+      "decoded_key_part_size": 32,
+      "decoded_ciphertext_part_size": 356
+    }
+  ],
+  "delete_results": [
+    {
+      "node_name": "fsn",
+      "http_status": 200
+    },
+    {
+      "node_name": "nbg",
+      "http_status": 200
+    },
+    {
+      "node_name": "hel",
+      "http_status": 200
+    }
+  ],
+  "assertions": {
+    "all_store_http_201": true,
+    "all_retrieve_http_200": true,
+    "recombined_equals_original": true,
+    "all_delete_http_200": true
+  },
+  "observations": [
+    "Current live fragnode API requires actor query parameter on authenticated endpoints; review separately.",
+    "No raw prescription payload or bearer token is written to evidence files."
+  ]
+}

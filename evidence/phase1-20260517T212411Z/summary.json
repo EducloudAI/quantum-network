@@ -1,0 +1,20 @@
+{
+  "run_id": "quantum-network-phase1-20260517T212411Z",
+  "status": "passed",
+  "tests": [
+    {
+      "id": "fragment-roundtrip",
+      "status": "passed",
+      "duration_ms": 0.78
+    },
+    {
+      "id": "3node-smoke",
+      "status": "passed",
+      "duration_ms": 137.413
+    }
+  ],
+  "evidence_dir": "docs/02-validation/evidence/quantum-network-phase1/quantum-network-phase1-20260517T212411Z",
+  "plaintext_sha256": "2f436c33f92dd40fab861b568a945a15fb29fec5aaf64d822eb2ed9a75c10b51",
+  "raw_patient_data_logged": false,
+  "secrets_logged": false
+}

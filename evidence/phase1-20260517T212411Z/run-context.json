@@ -1,0 +1,31 @@
+{
+  "run_id": "quantum-network-phase1-20260517T212411Z",
+  "collected_at": "2026-05-17T21:24:11.463037+00:00",
+  "host": "Ubuntu-2204-jammy-amd64-base",
+  "platform": "Linux-5.15.0-164-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "git": {
+    "commit": "27c4d4b741fb17c3f04914e1103eae062e2b8dca",
+    "branch": "main",
+    "status_short": "?? docs/02-validation/\n?? tools/"
+  },
+  "nodes": [
+    {
+      "name": "fsn",
+      "base_url": "http://10.100.0.1:8000",
+      "role": "local fragnode on main server"
+    },
+    {
+      "name": "nbg",
+      "base_url": "http://10.100.0.2:8000",
+      "role": "pharmacy fragnode"
+    },
+    {
+      "name": "hel",
+      "base_url": "http://10.100.0.3:8000",
+      "role": "pharmacy fragnode"
+    }
+  ],
+  "raw_patient_data_logged": false,
+  "secrets_logged": false
+}

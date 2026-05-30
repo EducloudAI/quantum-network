@@ -1,0 +1,49 @@
+{
+  "test_id": "fragment-roundtrip",
+  "name": "Fragment split + recombine roundtrip",
+  "status": "passed",
+  "duration_ms": 0.78,
+  "plaintext_sha256": "2f436c33f92dd40fab861b568a945a15fb29fec5aaf64d822eb2ed9a75c10b51",
+  "recombined_sha256": "2f436c33f92dd40fab861b568a945a15fb29fec5aaf64d822eb2ed9a75c10b51",
+  "metadata": {
+    "fragment_id": "ddf81eb5-efbe-4a0e-afe2-db8092300784",
+    "nonce_b64": "GawCAtn2SyyZryGE",
+    "aad_b64": "Y2xhaW0zLXBoYXNlMQ==",
+    "plaintext_size": 340,
+    "ciphertext_size": 356,
+    "node_names": [
+      "fsn",
+      "nbg",
+      "hel"
+    ]
+  },
+  "share_evidence": [
+    {
+      "node_name": "fsn",
+      "share_index": 0,
+      "key_part_size": 32,
+      "ciphertext_part_size": 356,
+      "encoded_share_sha256": "37b71c198f39f86503c388a44724f9f60099c377a4fd859c822f56def40381b6"
+    },
+    {
+      "node_name": "nbg",
+      "share_index": 1,
+      "key_part_size": 32,
+      "ciphertext_part_size": 356,
+      "encoded_share_sha256": "7a8df4aa1b4b74ebdcdea39d0bc3727f57fcb90d78dbc9676ef093c1b474f27b"
+    },
+    {
+      "node_name": "hel",
+      "share_index": 2,
+      "key_part_size": 32,
+      "ciphertext_part_size": 356,
+      "encoded_share_sha256": "01d857b65e61a8c8c09a6644169a85e574a5d7fa01d6207adee1eb6327d340c0"
+    }
+  ],
+  "assertions": {
+    "recombined_equals_original": true,
+    "three_shares_created": true,
+    "key_share_size_32_bytes": true,
+    "ciphertext_share_size_matches_metadata": true
+  }
+}

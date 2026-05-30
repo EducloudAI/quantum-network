@@ -1,0 +1,23 @@
+Copyright (c) 2026 Charles Doest
+
+PATENT NOTICE
+-------------
+
+The contents of this repository describe an invention for which a patent
+application has been filed (v1.0 filing version). All rights are reserved on
+the patent specification, claims, drawings and evidence documents.
+
+No part of the patent specification (under docs/) or the figures (under
+figures/) may be reproduced, distributed, or used to derive other works
+without prior written permission from the applicant.
+
+SOURCE CODE
+-----------
+
+The source code under src/ and the evidence files under evidence/ are
+published for inspection and reproducibility of the phase-1 validation
+only. They are made available "as is", without warranty of any kind,
+express or implied. Use of the source code for any purpose other than
+inspection requires prior written permission from the applicant.
+
+Contact: charles.doest@networking.tv
